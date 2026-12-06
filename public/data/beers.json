@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-04T16:30:43.578732+00:00",
-  "count": 2619,
+  "scraped_at": "2026-12-06T16:41:08.436558+00:00",
+  "count": 2618,
   "beers": [
     {
       "id": 1,
@@ -38284,21 +38284,6 @@
     },
     {
       "id": 2553,
-      "beer_name": "Mill Street Tankhouse Ale",
-      "quantity": 1,
-      "case_type": "Can",
-      "size_ml": 473,
-      "price": 3.49,
-      "original_price": null,
-      "abv": 5.2,
-      "country": "Canada",
-      "category": "Ontario Craft",
-      "beer_type": "Ale",
-      "url": "https://www.thebeerstore.ca/beers/mill-street-tankhouse-ale_1-X-Can-473-ml",
-      "dollars_per_serving_of_alcohol": 2.5186
-    },
-    {
-      "id": 2554,
       "beer_name": "Old Comrade Amber Ale",
       "quantity": 1,
       "case_type": "Can",
@@ -38313,7 +38298,7 @@
       "dollars_per_serving_of_alcohol": 2.3314
     },
     {
-      "id": 2555,
+      "id": 2554,
       "beer_name": "Steam Whistle Premium Pilsner",
       "quantity": 1,
       "case_type": "Can",
@@ -38328,7 +38313,7 @@
       "dollars_per_serving_of_alcohol": 2.1812
     },
     {
-      "id": 2556,
+      "id": 2555,
       "beer_name": "Steam Whistle Premium Pilsner",
       "quantity": 1,
       "case_type": "Can",
@@ -38343,7 +38328,7 @@
       "dollars_per_serving_of_alcohol": 2.4692
     },
     {
-      "id": 2557,
+      "id": 2556,
       "beer_name": "Steam Whistle Premium Pilsner",
       "quantity": 1,
       "case_type": "Keg",
@@ -38358,7 +38343,7 @@
       "dollars_per_serving_of_alcohol": 2.5906
     },
     {
-      "id": 2558,
+      "id": 2557,
       "beer_name": "Steam Whistle Premium Pilsner",
       "quantity": 1,
       "case_type": "Keg",
@@ -38373,7 +38358,7 @@
       "dollars_per_serving_of_alcohol": 2.1299
     },
     {
-      "id": 2559,
+      "id": 2558,
       "beer_name": "Steam Whistle Premium Pilsner",
       "quantity": 1,
       "case_type": "Keg",
@@ -38388,7 +38373,7 @@
       "dollars_per_serving_of_alcohol": 1.9595
     },
     {
-      "id": 2560,
+      "id": 2559,
       "beer_name": "Molson Cold Shots",
       "quantity": 1,
       "case_type": "Can",
@@ -38403,7 +38388,7 @@
       "dollars_per_serving_of_alcohol": 1.401
     },
     {
-      "id": 2561,
+      "id": 2560,
       "beer_name": "Carling Light",
       "quantity": 1,
       "case_type": "Can",
@@ -38418,7 +38403,7 @@
       "dollars_per_serving_of_alcohol": 2.1296
     },
     {
-      "id": 2562,
+      "id": 2561,
       "beer_name": "Coors Light",
       "quantity": 1,
       "case_type": "Keg",
@@ -38433,7 +38418,7 @@
       "dollars_per_serving_of_alcohol": 2.8171
     },
     {
-      "id": 2563,
+      "id": 2562,
       "beer_name": "Coors Light",
       "quantity": 1,
       "case_type": "Keg",
@@ -38448,7 +38433,7 @@
       "dollars_per_serving_of_alcohol": 2.4695
     },
     {
-      "id": 2564,
+      "id": 2563,
       "beer_name": "Coors Light",
       "quantity": 1,
       "case_type": "Can",
@@ -38463,7 +38448,7 @@
       "dollars_per_serving_of_alcohol": 2.4312
     },
     {
-      "id": 2565,
+      "id": 2564,
       "beer_name": "Coors Light",
       "quantity": 1,
       "case_type": "Can",
@@ -38478,7 +38463,7 @@
       "dollars_per_serving_of_alcohol": 2.7113
     },
     {
-      "id": 2566,
+      "id": 2565,
       "beer_name": "Molson Dry",
       "quantity": 1,
       "case_type": "Can",
@@ -38493,7 +38478,7 @@
       "dollars_per_serving_of_alcohol": 1.2682
     },
     {
-      "id": 2567,
+      "id": 2566,
       "beer_name": "Molson Dry",
       "quantity": 1,
       "case_type": "Can",
@@ -38508,7 +38493,7 @@
       "dollars_per_serving_of_alcohol": 1.5488
     },
     {
-      "id": 2568,
+      "id": 2567,
       "beer_name": "Carling Lager",
       "quantity": 1,
       "case_type": "Can",
@@ -38523,7 +38508,7 @@
       "dollars_per_serving_of_alcohol": 1.7385
     },
     {
-      "id": 2569,
+      "id": 2568,
       "beer_name": "Molson Canadian",
       "quantity": 1,
       "case_type": "Keg",
@@ -38538,7 +38523,7 @@
       "dollars_per_serving_of_alcohol": 2.2537
     },
     {
-      "id": 2570,
+      "id": 2569,
       "beer_name": "Molson Canadian",
       "quantity": 1,
       "case_type": "Keg",
@@ -38553,7 +38538,7 @@
       "dollars_per_serving_of_alcohol": 1.9756
     },
     {
-      "id": 2571,
+      "id": 2570,
       "beer_name": "Molson Canadian",
       "quantity": 1,
       "case_type": "Can",
@@ -38568,7 +38553,7 @@
       "dollars_per_serving_of_alcohol": 1.945
     },
     {
-      "id": 2572,
+      "id": 2571,
       "beer_name": "Molson Canadian",
       "quantity": 1,
       "case_type": "Can",
@@ -38583,7 +38568,7 @@
       "dollars_per_serving_of_alcohol": 2.169
     },
     {
-      "id": 2573,
+      "id": 2572,
       "beer_name": "Carling Ice",
       "quantity": 1,
       "case_type": "Can",
@@ -38598,7 +38583,7 @@
       "dollars_per_serving_of_alcohol": 1.5488
     },
     {
-      "id": 2574,
+      "id": 2573,
       "beer_name": "Rickards Red",
       "quantity": 1,
       "case_type": "Keg",
@@ -38613,7 +38598,7 @@
       "dollars_per_serving_of_alcohol": 2.3932
     },
     {
-      "id": 2575,
+      "id": 2574,
       "beer_name": "Rickards Red",
       "quantity": 1,
       "case_type": "Keg",
@@ -38628,7 +38613,7 @@
       "dollars_per_serving_of_alcohol": 2.017
     },
     {
-      "id": 2576,
+      "id": 2575,
       "beer_name": "Rickards Red",
       "quantity": 1,
       "case_type": "Can",
@@ -38643,7 +38628,7 @@
       "dollars_per_serving_of_alcohol": 2.2299
     },
     {
-      "id": 2577,
+      "id": 2576,
       "beer_name": "Molson Export",
       "quantity": 1,
       "case_type": "Keg",
@@ -38658,7 +38643,7 @@
       "dollars_per_serving_of_alcohol": 2.0162
     },
     {
-      "id": 2578,
+      "id": 2577,
       "beer_name": "Molson Export",
       "quantity": 1,
       "case_type": "Can",
@@ -38673,7 +38658,7 @@
       "dollars_per_serving_of_alcohol": 2.169
     },
     {
-      "id": 2579,
+      "id": 2578,
       "beer_name": "Molson Ultra",
       "quantity": 1,
       "case_type": "Keg",
@@ -38688,7 +38673,7 @@
       "dollars_per_serving_of_alcohol": 3.313
     },
     {
-      "id": 2580,
+      "id": 2579,
       "beer_name": "Molson Ultra",
       "quantity": 1,
       "case_type": "Can",
@@ -38703,7 +38688,7 @@
       "dollars_per_serving_of_alcohol": 3.8652
     },
     {
-      "id": 2581,
+      "id": 2580,
       "beer_name": "Busch Light",
       "quantity": 1,
       "case_type": "Can",
@@ -38718,7 +38703,7 @@
       "dollars_per_serving_of_alcohol": 2.1296
     },
     {
-      "id": 2582,
+      "id": 2581,
       "beer_name": "Busch Lager",
       "quantity": 1,
       "case_type": "Can",
@@ -38733,7 +38718,7 @@
       "dollars_per_serving_of_alcohol": 1.7301
     },
     {
-      "id": 2583,
+      "id": 2582,
       "beer_name": "Busch Lager",
       "quantity": 1,
       "case_type": "Keg",
@@ -38748,7 +38733,7 @@
       "dollars_per_serving_of_alcohol": 1.7623
     },
     {
-      "id": 2584,
+      "id": 2583,
       "beer_name": "Busch Lager",
       "quantity": 1,
       "case_type": "Can",
@@ -38763,7 +38748,7 @@
       "dollars_per_serving_of_alcohol": 1.8124
     },
     {
-      "id": 2585,
+      "id": 2584,
       "beer_name": "Bud Light",
       "quantity": 1,
       "case_type": "Can",
@@ -38778,7 +38763,7 @@
       "dollars_per_serving_of_alcohol": 2.3327
     },
     {
-      "id": 2586,
+      "id": 2585,
       "beer_name": "Bud Light",
       "quantity": 1,
       "case_type": "Keg",
@@ -38793,7 +38778,7 @@
       "dollars_per_serving_of_alcohol": 2.8174
     },
     {
-      "id": 2587,
+      "id": 2586,
       "beer_name": "Bud Light",
       "quantity": 1,
       "case_type": "Keg",
@@ -38808,7 +38793,7 @@
       "dollars_per_serving_of_alcohol": 2.4694
     },
     {
-      "id": 2588,
+      "id": 2587,
       "beer_name": "Bud Light",
       "quantity": 1,
       "case_type": "Can",
@@ -38823,7 +38808,7 @@
       "dollars_per_serving_of_alcohol": 2.7113
     },
     {
-      "id": 2589,
+      "id": 2588,
       "beer_name": "Maximum Ice",
       "quantity": 1,
       "case_type": "Can",
@@ -38838,7 +38823,7 @@
       "dollars_per_serving_of_alcohol": 1.4218
     },
     {
-      "id": 2590,
+      "id": 2589,
       "beer_name": "Labatt Extra Dry",
       "quantity": 1,
       "case_type": "Can",
@@ -38853,7 +38838,7 @@
       "dollars_per_serving_of_alcohol": 1.4784
     },
     {
-      "id": 2591,
+      "id": 2590,
       "beer_name": "Budweiser",
       "quantity": 1,
       "case_type": "Can",
@@ -38868,7 +38853,7 @@
       "dollars_per_serving_of_alcohol": 1.8661
     },
     {
-      "id": 2592,
+      "id": 2591,
       "beer_name": "Budweiser",
       "quantity": 1,
       "case_type": "Bottle",
@@ -38883,7 +38868,7 @@
       "dollars_per_serving_of_alcohol": 2.095
     },
     {
-      "id": 2593,
+      "id": 2592,
       "beer_name": "Budweiser",
       "quantity": 1,
       "case_type": "Keg",
@@ -38898,7 +38883,7 @@
       "dollars_per_serving_of_alcohol": 2.2539
     },
     {
-      "id": 2594,
+      "id": 2593,
       "beer_name": "Budweiser",
       "quantity": 1,
       "case_type": "Keg",
@@ -38913,7 +38898,7 @@
       "dollars_per_serving_of_alcohol": 1.9755
     },
     {
-      "id": 2595,
+      "id": 2594,
       "beer_name": "Budweiser",
       "quantity": 1,
       "case_type": "Can",
@@ -38928,7 +38913,7 @@
       "dollars_per_serving_of_alcohol": 2.169
     },
     {
-      "id": 2596,
+      "id": 2595,
       "beer_name": "Labatt Blue",
       "quantity": 1,
       "case_type": "Can",
@@ -38943,7 +38928,7 @@
       "dollars_per_serving_of_alcohol": 1.3864
     },
     {
-      "id": 2597,
+      "id": 2596,
       "beer_name": "Labatt Blue",
       "quantity": 1,
       "case_type": "Keg",
@@ -38958,7 +38943,7 @@
       "dollars_per_serving_of_alcohol": 1.9755
     },
     {
-      "id": 2598,
+      "id": 2597,
       "beer_name": "Labatt Blue",
       "quantity": 1,
       "case_type": "Can",
@@ -38973,7 +38958,7 @@
       "dollars_per_serving_of_alcohol": 1.7037
     },
     {
-      "id": 2599,
+      "id": 2598,
       "beer_name": "Rolling Rock Pale Lager",
       "quantity": 1,
       "case_type": "Keg",
@@ -38988,7 +38973,7 @@
       "dollars_per_serving_of_alcohol": 2.7654
     },
     {
-      "id": 2600,
+      "id": 2599,
       "beer_name": "Rolling Rock Pale Lager",
       "quantity": 1,
       "case_type": "Keg",
@@ -39003,7 +38988,7 @@
       "dollars_per_serving_of_alcohol": 2.3308
     },
     {
-      "id": 2601,
+      "id": 2600,
       "beer_name": "Rolling Rock Pale Lager",
       "quantity": 1,
       "case_type": "Can",
@@ -39018,7 +39003,7 @@
       "dollars_per_serving_of_alcohol": 2.3266
     },
     {
-      "id": 2602,
+      "id": 2601,
       "beer_name": "Michelob Ultra",
       "quantity": 1,
       "case_type": "Can",
@@ -39033,7 +39018,7 @@
       "dollars_per_serving_of_alcohol": 2.3927
     },
     {
-      "id": 2603,
+      "id": 2602,
       "beer_name": "Michelob Ultra",
       "quantity": 1,
       "case_type": "Keg",
@@ -39048,7 +39033,7 @@
       "dollars_per_serving_of_alcohol": 3.1111
     },
     {
-      "id": 2604,
+      "id": 2603,
       "beer_name": "Michelob Ultra",
       "quantity": 1,
       "case_type": "Keg",
@@ -39063,7 +39048,7 @@
       "dollars_per_serving_of_alcohol": 2.6221
     },
     {
-      "id": 2605,
+      "id": 2604,
       "beer_name": "Michelob Ultra",
       "quantity": 1,
       "case_type": "Can",
@@ -39078,7 +39063,7 @@
       "dollars_per_serving_of_alcohol": 2.8989
     },
     {
-      "id": 2606,
+      "id": 2605,
       "beer_name": "Bud Light Lime",
       "quantity": 1,
       "case_type": "Can",
@@ -39093,7 +39078,7 @@
       "dollars_per_serving_of_alcohol": 2.8989
     },
     {
-      "id": 2607,
+      "id": 2606,
       "beer_name": "Labatt 50 Ale",
       "quantity": 1,
       "case_type": "Keg",
@@ -39108,7 +39093,7 @@
       "dollars_per_serving_of_alcohol": 1.9755
     },
     {
-      "id": 2608,
+      "id": 2607,
       "beer_name": "Alexander Keiths Ipa",
       "quantity": 1,
       "case_type": "Keg",
@@ -39123,7 +39108,7 @@
       "dollars_per_serving_of_alcohol": 2.4889
     },
     {
-      "id": 2609,
+      "id": 2608,
       "beer_name": "Alexander Keiths Ipa",
       "quantity": 1,
       "case_type": "Keg",
@@ -39138,7 +39123,7 @@
       "dollars_per_serving_of_alcohol": 2.0977
     },
     {
-      "id": 2610,
+      "id": 2609,
       "beer_name": "Alexander Keiths Ipa",
       "quantity": 1,
       "case_type": "Can",
@@ -39153,7 +39138,7 @@
       "dollars_per_serving_of_alcohol": 2.3191
     },
     {
-      "id": 2611,
+      "id": 2610,
       "beer_name": "Alexander Keiths Red",
       "quantity": 1,
       "case_type": "Keg",
@@ -39168,7 +39153,7 @@
       "dollars_per_serving_of_alcohol": 2.0977
     },
     {
-      "id": 2612,
+      "id": 2611,
       "beer_name": "Perth Euro Pilsner",
       "quantity": 1,
       "case_type": "Can",
@@ -39183,7 +39168,7 @@
       "dollars_per_serving_of_alcohol": 2.4737
     },
     {
-      "id": 2613,
+      "id": 2612,
       "beer_name": "Old Style Pilsner",
       "quantity": 1,
       "case_type": "Can",
@@ -39198,7 +39183,7 @@
       "dollars_per_serving_of_alcohol": 1.6437
     },
     {
-      "id": 2614,
+      "id": 2613,
       "beer_name": "Old Style Pilsner",
       "quantity": 1,
       "case_type": "Keg",
@@ -39213,7 +39198,7 @@
       "dollars_per_serving_of_alcohol": 1.6566
     },
     {
-      "id": 2615,
+      "id": 2614,
       "beer_name": "Old Vienna",
       "quantity": 1,
       "case_type": "Keg",
@@ -39228,7 +39213,7 @@
       "dollars_per_serving_of_alcohol": 1.9756
     },
     {
-      "id": 2616,
+      "id": 2615,
       "beer_name": "Old Vienna",
       "quantity": 1,
       "case_type": "Can",
@@ -39243,7 +39228,7 @@
       "dollars_per_serving_of_alcohol": 1.7037
     },
     {
-      "id": 2617,
+      "id": 2616,
       "beer_name": "Black Ice",
       "quantity": 1,
       "case_type": "Can",
@@ -39258,7 +39243,7 @@
       "dollars_per_serving_of_alcohol": 1.2254
     },
     {
-      "id": 2618,
+      "id": 2617,
       "beer_name": "Blue Moon Belgian White",
       "quantity": 1,
       "case_type": "Keg",
@@ -39273,7 +39258,7 @@
       "dollars_per_serving_of_alcohol": 1.9423
     },
     {
-      "id": 2619,
+      "id": 2618,
       "beer_name": "Blue Moon Belgian White",
       "quantity": 1,
       "case_type": "Can",

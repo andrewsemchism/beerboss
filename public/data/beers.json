@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-21T17:23:03.544861+00:00",
+  "scraped_at": "2026-12-22T15:23:38.441114+00:00",
   "count": 2621,
   "beers": [
     {
@@ -49,6 +49,21 @@
     },
     {
       "id": 4,
+      "beer_name": "Molson Canadian",
+      "quantity": 28,
+      "case_type": "Bottle",
+      "size_ml": 341,
+      "price": 34.99,
+      "original_price": 45.49,
+      "abv": 5.0,
+      "country": "Canada",
+      "category": "Premium",
+      "beer_type": "Lager",
+      "url": "https://www.thebeerstore.ca/beers/molson-canadian_28-X-Bottle-341-ml",
+      "dollars_per_serving_of_alcohol": 1.3009
+    },
+    {
+      "id": 5,
       "beer_name": "Kronenbourg 1664 Blanc",
       "quantity": 24,
       "case_type": "Bottle",
@@ -63,7 +78,7 @@
       "dollars_per_serving_of_alcohol": 1.9718
     },
     {
-      "id": 5,
+      "id": 6,
       "beer_name": "Stella Artois",
       "quantity": 24,
       "case_type": "Bottle",
@@ -78,7 +93,7 @@
       "dollars_per_serving_of_alcohol": 2.1959
     },
     {
-      "id": 6,
+      "id": 7,
       "beer_name": "Corona",
       "quantity": 24,
       "case_type": "Bottle",
@@ -93,7 +108,7 @@
       "dollars_per_serving_of_alcohol": 2.2894
     },
     {
-      "id": 7,
+      "id": 8,
       "beer_name": "Beau'S Lug Tread Lagered Ale",
       "quantity": 24,
       "case_type": "Can",
@@ -108,7 +123,7 @@
       "dollars_per_serving_of_alcohol": 1.7136
     },
     {
-      "id": 8,
+      "id": 9,
       "beer_name": "Heineken Nv",
       "quantity": 24,
       "case_type": "Bottle",
@@ -123,7 +138,7 @@
       "dollars_per_serving_of_alcohol": 2.1062
     },
     {
-      "id": 9,
+      "id": 10,
       "beer_name": "Steam Whistle Premium Pilsner",
       "quantity": 24,
       "case_type": "Bottle",
@@ -138,7 +153,7 @@
       "dollars_per_serving_of_alcohol": 2.1251
     },
     {
-      "id": 10,
+      "id": 11,
       "beer_name": "Peroni Nastro Azzurro",
       "quantity": 12,
       "case_type": "Can",
@@ -153,7 +168,7 @@
       "dollars_per_serving_of_alcohol": 1.8846
     },
     {
-      "id": 11,
+      "id": 12,
       "beer_name": "Peroni Nastro Azzurro",
       "quantity": 12,
       "case_type": "Bottle",
@@ -168,7 +183,7 @@
       "dollars_per_serving_of_alcohol": 2.3018
     },
     {
-      "id": 12,
+      "id": 13,
       "beer_name": "Guinness Pub Draught",
       "quantity": 4,
       "case_type": "Can",
@@ -181,21 +196,6 @@
       "beer_type": "Stout",
       "url": "https://www.thebeerstore.ca/beers/guinness-pub-draught_4-X-Can-440-ml",
       "dollars_per_serving_of_alcohol": 2.639
-    },
-    {
-      "id": 13,
-      "beer_name": "Molson Canadian",
-      "quantity": 28,
-      "case_type": "Bottle",
-      "size_ml": 341,
-      "price": 34.99,
-      "original_price": null,
-      "abv": 5.0,
-      "country": "Canada",
-      "category": "Premium",
-      "beer_type": "Lager",
-      "url": "https://www.thebeerstore.ca/beers/molson-canadian_28-X-Bottle-341-ml",
-      "dollars_per_serving_of_alcohol": 1.3009
     },
     {
       "id": 14,

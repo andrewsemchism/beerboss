@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-22T15:23:38.441114+00:00",
+  "scraped_at": "2026-12-23T15:19:31.441294+00:00",
   "count": 2621,
   "beers": [
     {
@@ -26228,14 +26228,14 @@
       "quantity": 4,
       "case_type": "Can",
       "size_ml": 473,
-      "price": 6.75,
+      "price": 0.0,
       "original_price": null,
       "abv": 5.2,
       "country": "Canada",
       "category": "International",
       "beer_type": "Lager",
       "url": "https://www.thebeerstore.ca/beers/faxe-amber-lager_4-X-Can-473-ml",
-      "dollars_per_serving_of_alcohol": 1.2178
+      "dollars_per_serving_of_alcohol": 0.0
     },
     {
       "id": 1750,
